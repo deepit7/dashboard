@@ -1,0 +1,95 @@
+Subject,Chapter Name,Correct,Incorrect,Total Questions,Unattempted,Marks
+Botany,Photosynthesis,2,2,8,4,8
+Botany,Plant Physiology,0,1,13,12,0
+Botany,Plant Anatomy,0,2,3,1,0
+Botany,Reproductive Botany,2,1,3,0,8
+Botany,Molecular Biology,0,0,1,1,0
+Botany,Biotechnology,1,0,4,3,4
+Botany,Mendelian Genetics,2,2,4,0,8
+Botany,Agriculture,0,1,1,0,0
+Botany,DNA Replication,2,0,2,0,8
+Botany,Human Genetics,1,0,1,0,4
+Botany,Human Reproduction,0,1,1,0,0
+Botany,Cell Structure,1,0,1,0,4
+Botany,Bacterial Structure,0,1,1,0,0
+Botany,Evolutionary Biology,0,1,1,0,0
+Botany,Flowering Plants,0,1,1,0,0
+Botany,Ecosystem Dynamics,1,0,1,0,4
+Botany,Water Relations,1,0,1,0,4
+Botany,Contraception,1,0,2,1,4
+Botany,Male Reproductive System,1,0,1,0,4
+Botany,Reproductive Biology,1,0,1,0,4
+Chemistry,Chemical Reactions,0,1,1,0,0
+Chemistry,Biochemistry,0,1,1,0,0
+Chemistry,Physical Chemistry,2,0,4,2,8
+Chemistry,Metallurgy,0,1,1,0,0
+Chemistry,Extraction of Metals,0,0,1,1,0
+Chemistry,Coordination Chemistry,1,0,1,0,4
+Chemistry,Pharmacology,0,1,1,0,0
+Chemistry,Transition Metals,1,0,1,0,4
+Chemistry,Periodic Properties,1,0,1,0,4
+Chemistry,Surfactants,2,0,2,0,8
+Chemistry,Amines,4,1,6,1,16
+Chemistry,Aromatic Compounds,1,0,2,1,4
+Chemistry,Alcohols and Phenols,1,0,1,0,4
+Chemistry,Electrolysis,2,0,2,0,8
+Chemistry,Electrochemical Cells,0,0,2,2,0
+Chemistry,Surface Chemistry,3,0,3,0,12
+Chemistry,States of Matter,1,0,1,0,4
+Chemistry,Chemical Bonding,1,1,3,1,4
+Chemistry,Organic Chemistry,2,0,2,0,8
+Chemistry,Periodic Table,0,1,2,1,0
+Chemistry,Chemical Equilibrium,1,0,1,0,4
+Chemistry,Acids and Bases,1,0,1,0,4
+Chemistry,Solutions,1,0,1,0,4
+Chemistry,Thermodynamics,0,1,1,0,0
+Chemistry,Chemical Calculations,0,0,1,1,0
+Chemistry,Oxides,1,0,1,0,4
+Chemistry,Equilibrium,1,0,1,0,4
+Physics,Thermodynamics,8,0,8,0,32
+Physics,Optics,4,0,4,0,16
+Physics,Dynamics,3,1,5,1,12
+Physics,Mechanical Properties of Solids,0,0,1,1,0
+Physics,Fluid Mechanics,0,2,2,0,0
+Physics,System of Particles and Rotational Motion,0,1,1,0,0
+Physics,Kinematics,1,0,1,0,4
+Physics,Magnetic Effects of Current and Magnetism,0,2,3,1,0
+Physics,Electrostatics,3,0,3,0,12
+Physics,Electromagnetic Waves,0,0,2,2,0
+Physics,Capacitance,1,0,3,2,4
+Physics,Atomic Structure,0,0,1,1,0
+Physics,Waves,1,0,1,0,4
+Physics,Electromagnetic Induction,0,1,1,0,0
+Physics,Magnetic Effects of Current,0,2,3,1,0
+Physics,Alternating Current,0,0,1,1,0
+Physics,Electric Fields,2,0,2,0,8
+Physics,Sound,0,0,1,1,0
+Physics,Simple Harmonic Motion,0,1,1,0,0
+Physics,Collision,0,1,1,0,0
+Zoology,Muscle Physiology,0,1,2,1,0
+Zoology,Reproductive Physiology,3,0,3,0,12
+Zoology,Cell Biology,0,1,4,3,0
+Zoology,Skeletal System,3,0,4,1,12
+Zoology,Developmental Biology,0,1,1,0,0
+Zoology,Histology,2,1,4,1,8
+Zoology,Physiology,2,0,2,0,8
+Zoology,Excretory System,1,0,1,0,4
+Zoology,Reproductive Anatomy,2,0,2,0,8
+Zoology,Endocrinology,0,1,1,0,0
+Zoology,Invertebrate Zoology,0,1,3,2,0
+Zoology,Musculoskeletal System,1,0,1,0,4
+Zoology,Microbiology,0,1,1,0,0
+Zoology,Zoology,1,0,1,0,4
+Zoology,Biotechnology,2,1,3,0,8
+Zoology,Mendelian Genetics,1,1,2,0,4
+Zoology,DNA Replication,1,0,1,0,4
+Zoology,RNA and Protein Synthesis,1,0,1,0,4
+Zoology,Pollution,0,0,1,1,0
+Zoology,Nucleic Acids,0,1,1,0,0
+Zoology,Plant Adaptations,0,0,1,1,0
+Zoology,Angiosperms,0,1,1,0,0
+Zoology,Photosynthesis,0,0,1,1,0
+Zoology,Cell Organelles,0,0,1,1,0
+Zoology,Eye Structure,1,0,1,0,4
+Zoology,Respiratory System,0,0,1,1,0
+Overall Subject,Overall Summary,115,18,180,47,460
